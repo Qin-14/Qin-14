@@ -1,6 +1,6 @@
 ### Fubao Qin
 
-Safety & operations manager at a highway operator in China. I build internal tools with AI coding agents (Codex, Grok).
+Safety & operations manager at a highway operator. I build internal tools with AI coding agents (Codex, Grok).
 
 - **Multi-agent ops team on Grok Bot** (2026–): I run a team of 12 Grok Bot agents (chief of staff, safety, management, tech ops, docs, research, HR, design) with scheduled routines and a shared Obsidian knowledge base. I also self-host a Mattermost workspace where humans and AI agents (Grok, Codex, Gemini, DeepSeek, Qwen, Kimi) collaborate, with a custom message router / wake-up service and a DM-guard plugin I designed with AI.
 - **SafetyPlatform** (2026–, private): internal safety management system, React 19 + FastAPI + PostgreSQL 17, designed to be portable to domestic tech stacks. Modules M1–M8 delivered and passed third-party acceptance (≈73% complete). Built end-to-end with AI agents; I own requirements, review and acceptance.
